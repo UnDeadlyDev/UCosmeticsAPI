@@ -6,7 +6,7 @@
 The official public API for **UCosmetics**, a Minecraft cosmetics plugin.
 Manage cosmetics, query player collections, and listen to cosmetic events from your own addons.
 
-This documentation describes **API 1.1.0**, including the player-scheduler helpers introduced for Paper/Folia integrations.
+This documentation describes **API 1.2.0**, including the player-scheduler helpers introduced for Paper/Folia integrations.
 
 ## Features
 
@@ -19,7 +19,7 @@ This documentation describes **API 1.1.0**, including the player-scheduler helpe
 ## Requirements
 
 - **Java 21** for this API build.
-- A UCosmetics plugin build implementing **API 1.1.0**.
+- A UCosmetics plugin build implementing **API 1.2.0**.
 - A server version supported by that UCosmetics build. Folia integrations must follow the threading rules below; API helpers do not establish compatibility for every cosmetic or third-party integration.
 
 The API JAR is a development dependency, **not a standalone server plugin**. Install the UCosmetics plugin on the server.
@@ -39,7 +39,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.github.UndeadlyDev:UCosmeticsAPI:1.1.0'
+    compileOnly 'com.github.UndeadlyDev:UCosmeticsAPI:1.2.0'
 }
 ```
 
@@ -57,7 +57,7 @@ dependencies {
     <dependency>
         <groupId>com.github.UndeadlyDev</groupId>
         <artifactId>UCosmeticsAPI</artifactId>
-        <version>1.1.0</version>
+        <version>1.2.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
